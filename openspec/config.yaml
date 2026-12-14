@@ -1,0 +1,4 @@
+schema: spec-driven
+
+context: |
+  Пишите по-русски. Сохраните заголовки OpenSpec и ключевые слова SHALL, MUST, WHEN, THEN.
